@@ -1,0 +1,1 @@
+# patakeja-simple-architecture.drawio
